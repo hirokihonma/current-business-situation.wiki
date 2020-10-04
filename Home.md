@@ -2,8 +2,7 @@
 
 ## 外部環境
 * [市場](https://github.com/hirokihonma/current-business-situation/wiki/01_01.%E5%B8%82%E5%A0%B4)
-  * 市場環境
-  * 市場規模
+  * [市場環境](https://github.com/hirokihonma/current-business-situation/wiki/01_01_01.%E5%B8%82%E5%A0%B4%E7%92%B0%E5%A2%83)
 * 競合
   * 競合のリストアップ
   * 戦略・リソース把握
