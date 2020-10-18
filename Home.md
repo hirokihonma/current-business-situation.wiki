@@ -3,10 +3,10 @@
 ## 外部環境
 * [市場](https://github.com/hirokihonma/current-business-situation/wiki/01_01.%E5%B8%82%E5%A0%B4)
   * [市場環境](https://github.com/hirokihonma/current-business-situation/wiki/01_01_01.%E5%B8%82%E5%A0%B4%E7%92%B0%E5%A2%83)
-* 競合
-  * 競合のリストアップ
-  * 戦略・リソース把握
-  * 競合との関係
+* [競合](https://github.com/hirokihonma/current-business-situation/wiki/01_02.%E7%AB%B6%E5%90%88)
+  * [競合のリストアップ](https://github.com/hirokihonma/current-business-situation/wiki/01_02_01.%E7%AB%B6%E5%90%88%E3%81%AE%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+  * [戦略・リソース把握](https://github.com/hirokihonma/current-business-situation/wiki/01_02_02.%E6%88%A6%E7%95%A5%E3%83%BB%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E6%8A%8A%E6%8F%A1)
+  * [競合との関係](https://github.com/hirokihonma/current-business-situation/wiki/01_02_03.%E7%AB%B6%E5%90%88%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82)
 
 ## 内部環境
 * 事業主
