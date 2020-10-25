@@ -9,10 +9,9 @@
   * [競合との関係](https://github.com/hirokihonma/current-business-situation/wiki/01_02_03.%E7%AB%B6%E5%90%88%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82)
 
 ## 内部環境
-* 事業主
-  * 全体戦略
-  * 経営資源
-  * ビジネスモデル
+* [事業主](https://github.com/hirokihonma/current-business-situation/wiki/02_01.%E4%BA%8B%E6%A5%AD%E4%B8%BB)
+  * 組織体制
+  * [ビジネスモデル](https://github.com/hirokihonma/current-business-situation/wiki/02_01_02.%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB)
 
 ## KSF抽出
 競合製品と差別化し、顧客にアピールできるような自社製品の提供価値を決定する
