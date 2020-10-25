@@ -15,5 +15,4 @@
 
 ## KSF抽出
 競合製品と差別化し、顧客にアピールできるような自社製品の提供価値を決定する
-* 類似化
-* 差別化
+* [類似化・差別化](https://github.com/hirokihonma/current-business-situation/wiki/03_01_01.%E9%A1%9E%E4%BC%BC%E5%8C%96%E3%83%BB%E5%B7%AE%E5%88%A5%E5%8C%96)
